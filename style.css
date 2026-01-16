@@ -1,0 +1,143 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+body{
+   font-family: Arial, Helvetica, sans-serif;
+      background: #222;
+      padding: 20px;
+}
+.card{
+   width: 90%;
+   max-width: 470px;
+   background: linear-gradient(135deg,#00feba,#5b548a);
+   color: white;
+   margin: 50px auto;
+   border-radius: 20px;
+   padding: 40px 35px;
+   text-align: center;
+}
+.search{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   flex-wrap: wrap;
+}
+.search input{
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  color: #555;
+  padding: 10px 25px;
+  height: 60px;
+  border-radius: 30px;
+  flex: 1 1 250px;
+  margin-right: 16px;
+  font-size: 18px;
+  min-width: 0;
+}
+.search button{
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  flex: 0 0 auto;
+  margin-top: 10px;
+}
+.search button img{
+  width: 16px;
+}
+.weather-icon{
+    width: 170px;
+    margin-top: 30px;
+    max-width: 100%; 
+      height: auto;
+}
+.weather h2{
+  font-size: 25px;
+  font-weight: 400;
+  margin-top: -10px;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+.col{
+    display: flex;
+     align-items: center;
+     text-align: left; 
+     margin-bottom: 20px;
+      width: 48%;   
+}
+.col img{
+    width: 40px;
+    margin-right: 10px;
+
+}
+.humidity, .wind{
+   font-size: 28px;
+   margin-top: -6px;
+}
+.weather{
+    display: none;
+}
+.error{
+    text-align: left;
+    margin-left: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+    display: none;
+}
+
+
+
+
+/* ======================================== */
+         /*  RESPONSIVE BREAKPOINTS  */
+/* ======================================== */
+    @media (max-width: 480px) {
+      .card {
+        padding: 30px 20px;
+      }
+      .search input {
+        margin-right: 0;
+        flex: 1 1 100%;
+        margin-bottom: 10px;
+      }
+      .search button {
+        width: 100%;
+        max-width: 60px;
+        margin: 0 auto;
+      }
+      .details {
+        flex-direction: column;
+        padding: 0 10px;
+      }
+      .col {
+        width: 100%;
+      }
+      .humidity, .wind {
+        font-size: 24px;
+      }
+      .weather-icon {
+        width: 120px;
+      }
+      .weather h2 {
+        font-size: 22px;
+      }
+    }
+
+
+
+
+
+
